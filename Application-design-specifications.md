@@ -2,7 +2,7 @@
 
 ## Name of the app:
 
-IT-support tool
+Support Tool - STool
 
 ## Users:
 
@@ -10,7 +10,7 @@ Company employees and IT-personnel
 
 ## Needs, purpose:
 
-The purpose of the application is to allow users to send support requests to the IT-personnel who can view all requests through the application. The application should allow the users to create these tickets with information about their issues.
+The purpose of the application is to allow users to send support requests to the IT-personnel who can view all requests through the application. The application should allow the users to create these tickets with information about their issues as well as edit and remove tickets.
 
 # User-stories for user "Employee" identifying **entities**, _attributes_ and `operations`
 
@@ -32,17 +32,17 @@ The users can also `create new tickets`. When creating a new ticket the user has
 
 ## 5. Editing an existing ticket
 
-Users can always `edit tickets` created by them.
+Users can always `edit tickets` they have created by clicking them. A new window will appear displaying information about the ticket. Editing said information and cliking "ok" will submit the changes to the **database**.
 
 ## 6. Deleting existing tickets
 
-Users can `delete` any tickets created by them.
+Users can `delete` any tickets created by them. When `editing `an existing ticket they can click "delete" to remove the ticket.
 
 # User-stories for user "Admin" identifying **entities**, _attributes_ and `operations`
 
 ## 1. Creating an account
 
-**Admins **can `register `with new **credentials** similarly to **normal users**. Registering requires the admin to `input `their _email, password, first name and last name_.
+**Admins** can `register `with new **credentials** similarly to **normal users**. Registering requires the admins to `input `their _email, password, first name and last name_.
 
 ## 2. Logging in
 
