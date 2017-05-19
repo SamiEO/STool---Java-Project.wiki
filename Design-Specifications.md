@@ -1,6 +1,8 @@
 # General requirements
+
 ## Name of the app:
 IT-support tool
+
 ##Users:
 Company employees and IT-personnel
 ##Needs, purpose:
