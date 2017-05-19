@@ -10,9 +10,9 @@ Company employees and IT-personnel
 
 ## Needs, purpose:
 
-The purpose of the system is to allow users to send support requests to the IT-personnel who can view all requests through the system. The system should allow the users to create these tickets with information about their issues and the urgency of the request.
+The purpose of the application is to allow users to send support requests to the IT-personnel who can view all requests through the application. The application should allow the users to create these tickets with information about their issues.
 
-# User-stories for user "Employee" identifying entities, attributes and operations
+# User-stories for user "Employee" identifying <font color="red">entities</font>, attributes and operations
 
 ## 1. Creating an account
 
