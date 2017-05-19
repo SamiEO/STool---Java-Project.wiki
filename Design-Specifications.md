@@ -12,7 +12,7 @@ Company employees and IT-personnel
 
 The purpose of the application is to allow users to send support requests to the IT-personnel who can view all requests through the application. The application should allow the users to create these tickets with information about their issues.
 
-# User-stories for user "Employee" identifying <font color="red">entities</font>, attributes and operations
+# User-stories for user "Employee" identifying **entities**, _attributes _and `operations`
 
 ## 1. Creating an account
 
