@@ -1,11 +1,14 @@
 # Login window
-image of login window here
+![](http://i.imgur.com/erDtwad.png)
+
+# Register window
+![](http://i.imgur.com/L0W5q5u.png)
 
 # Ticket window
-image of logged in view here
+![](http://i.imgur.com/zOX568I.png)
 
 # New ticket window
-image of new ticket window here
+![](http://i.imgur.com/5pEZeVj.png)
 
 # Ticket details window
-image of ticket details here
+![](http://i.imgur.com/XZb8POu.png)
