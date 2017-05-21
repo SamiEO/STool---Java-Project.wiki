@@ -64,6 +64,6 @@ Admins `can edit` all **tickets** regardless of who created them.
 
 Admins can choose to `delete` any ticket regardless of who created it.
 
-# Class design
+# Class designs
 
-![Java Classes](http://i.imgur.com/dpdsQyq.png)
+![Java Classes](http://i.imgur.com/Pa7W2o2.png)
